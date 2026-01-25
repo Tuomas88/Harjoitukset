@@ -19,12 +19,11 @@ while state_of_inquiry == True:
 
     if isinstance(input_we_use, float):
 
-        print(inches_to_check)
         use_inches = float(inches_to_check)
 
         if use_inches > 0.0:
             answer = float(check_inches(use_inches))
-            print(answer)
+            print(inches_to_check + " tuumaa on " + str(answer) + " senttimetriä")
 
         elif use_inches < 0.0:
             state_of_inquiry = False

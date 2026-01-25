@@ -12,4 +12,4 @@ while counter < 1001:
 
 for listing in range(0,len(list_of_threes), 15):
     print(*list_of_threes[listing:listing+15])
-print(len(list_of_threes))
+print("1000 on jaollinen kolmella " + str(len(list_of_threes)) + " kertaa.")
